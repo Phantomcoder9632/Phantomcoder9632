@@ -1,16 +1,16 @@
 <!-- Header Wave -->
 ![header](https://capsule-render.vercel.app/api?type=waving&color=6E40C9,0D1117&height=220&section=header&text=Bikram%20Hawladar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%7C%20Backend%20Developer%20%7C%20IIIT%20Dharwad&descAlignY=56&descSize=18)
 
-<!-- Visitor Badge -->
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Phantomcoder9632&color=blueviolet&style=flat&label=Profile+Views"/>
-</p>
-
 <!-- Typing Animation -->
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Building+AI-powered+backend+systems;FastAPI+%7C+LangChain+%7C+ChromaDB+%7C+Docker;2%C3%97+Hackathon+2nd+Place+%40+IIT+%2B+IIIT;Research+Intern+%40+NIT+Durgapur;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG"/>
   </a>
+</p>
+
+<!-- Visitor Badge -->
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Phantomcoder9632&color=blueviolet&style=flat&label=Profile+Views"/>
 </p>
 
 ---
